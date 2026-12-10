@@ -56,6 +56,12 @@ I am a **Computer Engineering** undergraduate at the **Faculty of Computer Scien
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Scapy](https://img.shields.io/badge/Scapy%20%26%20Nmap-0F766E?style=for-the-badge&logo=wireshark&logoColor=white)
 
+### 🐧 Linux Environments
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
 ---
 
 ## GitHub Stats
