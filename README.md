@@ -62,8 +62,8 @@ I am a **Computer Engineering** undergraduate at the **Faculty of Computer Scien
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KyuraNyx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuraNyx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" height="170" alt="Top Languages" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub Stats" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Top Languages" />
 
 <br />
 
