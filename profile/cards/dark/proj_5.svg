@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="166" viewBox="0 0 630 166">
+<style>
+  .reveal { opacity: 1; }
+  .sq { animation: sqWave 7s ease-in-out infinite; }
+  @keyframes sqWave {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.42; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .sq { animation: none !important; opacity: 1 !important; }
+  }
+</style>
+<rect x="1" y="1" width="628" height="164" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+<rect class="sq" x="24" y="24" width="12" height="12" rx="3" fill="#38BDF8" style="animation-delay:0.55s"/>
+<text class="reveal" x="46" y="36" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="700" fill="#F1F5F9" style="animation-delay:0.55s">prompt-regression-diff-runner</text>
+<text class="reveal" x="24" y="76" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#94A3B8" style="animation-delay:0.63s">Prompt versioning, A/B diff reports &amp; pytest CI regression gate</text>
+<circle cx="30" cy="130" r="6" fill="#3572A5"/>
+<text x="44" y="135" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">Python</text>
+<rect x="220" y="114" width="114" height="28" rx="8" fill="#17253B" stroke="#1E3A5F"/>
+<text x="277.0" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#38BDF8">Prompt CI</text>
+<rect x="344" y="114" width="114" height="28" rx="8" fill="#17253B" stroke="#1E3A5F"/>
+<text x="401.0" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#38BDF8">LangSmith</text>
+<rect x="468" y="114" width="72" height="28" rx="8" fill="#17253B" stroke="#1E3A5F"/>
+<text x="504.0" y="133" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#38BDF8">Diff</text>
+</svg>

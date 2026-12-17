@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="62" viewBox="0 0 1280 62">
+<style>
+  .reveal { opacity: 1; }
+  .sq { animation: sqWave 7s ease-in-out infinite; }
+  @keyframes sqWave {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.42; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .sq { animation: none !important; opacity: 1 !important; }
+  }
+</style>
+<rect x="1" y="1" width="1278" height="60" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+<circle cx="34" cy="31" r="5.5" fill="#38BDF8"/>
+<text x="52" y="37" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#F1F5F9">projects</text>
+<text x="164" y="37" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8">featured repositories (8)</text>
+</svg>

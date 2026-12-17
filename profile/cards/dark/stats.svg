@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="300" viewBox="0 0 630 300">
+<style>
+  .reveal { opacity: 1; }
+  .sq { animation: sqWave 7s ease-in-out infinite; }
+  @keyframes sqWave {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.42; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .sq { animation: none !important; opacity: 1 !important; }
+  }
+</style>
+<rect x="1" y="1" width="628" height="298" rx="18" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+<circle cx="32" cy="32" r="5.5" fill="#38BDF8"/>
+<text x="48" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#F1F5F9">stats</text>
+<text x="114" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8">gh api /users/KyuraNyx</text>
+<line x1="24" y1="54" x2="606" y2="54" stroke="#1E293B" stroke-width="1"/>
+<rect class="sq" x="55" y="221" width="46" height="17" rx="4" fill="#0C4A6E" style="animation-delay:0.15s"/>
+<rect class="sq" x="55" y="200" width="46" height="17" rx="4" fill="#0369A1" style="animation-delay:0.21s"/>
+<rect class="sq" x="55" y="179" width="46" height="17" rx="4" fill="#0EA5E9" style="animation-delay:0.27s"/>
+<rect class="sq" x="55" y="158" width="46" height="17" rx="4" fill="#38BDF8" style="animation-delay:0.33s"/>
+<rect class="sq" x="55" y="137" width="46" height="17" rx="4" fill="#7DD3FC" style="animation-delay:0.39s"/>
+<text class="reveal" x="78.0" y="127" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38BDF8" style="animation-delay:0.40s">19</text>
+<text x="78.0" y="268" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#94A3B8">Repos</text>
+<rect class="sq" x="173" y="221" width="46" height="17" rx="4" fill="#0C4A6E" style="animation-delay:0.25s"/>
+<rect class="sq" x="173" y="200" width="46" height="17" rx="4" fill="#0C4A6E" style="animation-delay:0.31s"/>
+<rect class="sq" x="173" y="179" width="46" height="17" rx="4" fill="#0369A1" style="animation-delay:0.37s"/>
+<rect class="sq" x="173" y="158" width="46" height="17" rx="4" fill="#0EA5E9" style="animation-delay:0.43s"/>
+<rect class="sq" x="173" y="137" width="46" height="17" rx="4" fill="#0EA5E9" style="animation-delay:0.49s"/>
+<rect class="sq" x="173" y="116" width="46" height="17" rx="4" fill="#38BDF8" style="animation-delay:0.55s"/>
+<rect class="sq" x="173" y="95" width="46" height="17" rx="4" fill="#7DD3FC" style="animation-delay:0.61s"/>
+<text class="reveal" x="196.0" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38BDF8" style="animation-delay:0.48s">73</text>
+<text x="196.0" y="268" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#94A3B8">Contribs</text>
+<rect class="sq" x="291" y="221" width="46" height="17" rx="4" fill="#0C4A6E" style="animation-delay:0.35s"/>
+<rect class="sq" x="291" y="200" width="46" height="17" rx="4" fill="#0369A1" style="animation-delay:0.41s"/>
+<rect class="sq" x="291" y="179" width="46" height="17" rx="4" fill="#0EA5E9" style="animation-delay:0.47s"/>
+<rect class="sq" x="291" y="158" width="46" height="17" rx="4" fill="#7DD3FC" style="animation-delay:0.53s"/>
+<text class="reveal" x="314.0" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38BDF8" style="animation-delay:0.56s">13</text>
+<text x="314.0" y="268" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#94A3B8">AI/DevOps</text>
+<rect class="sq" x="409" y="221" width="46" height="17" rx="4" fill="#132038" style="animation-delay:0.45s"/>
+<text class="reveal" x="432.0" y="211" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38BDF8" style="animation-delay:0.64s">0</text>
+<text x="432.0" y="268" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#94A3B8">PRs</text>
+<rect class="sq" x="527" y="221" width="46" height="17" rx="4" fill="#0C4A6E" style="animation-delay:0.55s"/>
+<rect class="sq" x="527" y="200" width="46" height="17" rx="4" fill="#7DD3FC" style="animation-delay:0.61s"/>
+<text class="reveal" x="550.0" y="190" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38BDF8" style="animation-delay:0.72s">2</text>
+<text x="550.0" y="268" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#94A3B8">Followers</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="304" viewBox="0 0 1280 304">
+<style>
+  .reveal { opacity: 1; }
+  .sq { animation: sqWave 7s ease-in-out infinite; }
+  @keyframes sqWave {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.42; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .sq { animation: none !important; opacity: 1 !important; }
+  }
+</style>
+<rect x="1" y="1" width="1278" height="302" rx="18" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+<circle cx="34" cy="34" r="6" fill="#38BDF8"/>
+<text x="52" y="40" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#F1F5F9">about</text>
+<text x="122" y="40" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8">git log --graph --oneline</text>
+<line x1="28" y1="58" x2="1252" y2="58" stroke="#1E293B" stroke-width="1"/>
+<line class="reveal" x1="56" y1="86" x2="56" y2="270" stroke="#38BDF8" stroke-width="2.5" style="animation-delay:0.2s"/>
+<circle class="reveal" cx="56" cy="87" r="5.5" fill="#38BDF8" style="animation-delay:0.25s"/>
+<text class="reveal" x="78" y="92" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.25s">a7f3e1d</text>
+<text class="reveal" x="158" y="92" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.25s"><tspan fill="#38BDF8" font-weight="700">(HEAD -&gt; main) </tspan>shipped 5 standalone AI Engineering repos: LangGraph, RAG, HITL, Eval &amp; Prompt CI</text>
+<text class="reveal" x="1244" y="92" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.25s">Dec 2026</text>
+<circle class="reveal" cx="56" cy="122" r="5.5" fill="#38BDF8" style="animation-delay:0.39s"/>
+<text class="reveal" x="78" y="127" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.39s">9c4b20e</text>
+<text class="reveal" x="158" y="127" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.39s">built 19-service Kafka/PySpark/Airflow Data Platform &amp; 4-node HA K3s cluster on AWS</text>
+<text class="reveal" x="1244" y="127" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.39s">Dec 2026</text>
+<circle class="reveal" cx="56" cy="157" r="5.5" fill="#38BDF8" style="animation-delay:0.53s"/>
+<text class="reveal" x="78" y="162" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.53s">5e81d4a</text>
+<text class="reveal" x="158" y="162" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.53s">appointed Software Sub-Division Mentor @ Atyabrama ROBOTIIK FILKOM UB</text>
+<text class="reveal" x="1244" y="162" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.53s">Dec 2026</text>
+<circle class="reveal" cx="56" cy="192" r="5.5" fill="#38BDF8" style="animation-delay:0.67s"/>
+<text class="reveal" x="78" y="197" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.67s">3b29c7f</text>
+<text class="reveal" x="158" y="197" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.67s">guided Operating Systems Practicum @ Information-Centric Network (ICN) Lab, UB</text>
+<text class="reveal" x="1244" y="197" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.67s">Aug-Dec 2026</text>
+<circle class="reveal" cx="56" cy="227" r="5.5" fill="#38BDF8" style="animation-delay:0.81s"/>
+<text class="reveal" x="78" y="232" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.81s">8d14f0c</text>
+<text class="reveal" x="158" y="232" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.81s">won 2nd Place National @ KRTI 2026 (AkashaNetra 3D LiDAR UAV, Technology Dev)</text>
+<text class="reveal" x="1244" y="232" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.81s">Apr-Oct 2026</text>
+<circle class="reveal" cx="56" cy="262" r="5.5" fill="#38BDF8" style="animation-delay:0.95s"/>
+<text class="reveal" x="78" y="267" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#94A3B8" style="animation-delay:0.95s">1a07b92</text>
+<text class="reveal" x="158" y="267" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" fill="#F1F5F9" style="animation-delay:0.95s">init: B.Eng. Computer Engineering @ Universitas Brawijaya (GPA 3.79 / 4.00)</text>
+<text class="reveal" x="1244" y="267" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#94A3B8" style="animation-delay:0.95s">Aug 2024</text>
+</svg>
