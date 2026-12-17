@@ -248,7 +248,7 @@ def render_header(theme: Dict[str, Any]) -> str:
     parts.append(
         f'<text class="reveal" x="378" y="294" font-family="{SANS_FAMILY}" font-size="22" font-weight="600" '
         f'fill="{theme["text"]}" style="animation-delay:0.8s">'
-        f'Computer Engineering @ FILKOM UB  •  DevOps</text>'
+        f'Computer Engineering @ FILKOM UB</text>'
     )
     parts.append(f'<circle class="reveal" cx="384" cy="324" r="5" fill="{theme["accent"]}" style="animation-delay:1.0s"/>')
     parts.append(
