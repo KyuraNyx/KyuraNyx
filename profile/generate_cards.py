@@ -173,7 +173,8 @@ def fetch_github_stats() -> Dict[str, Any]:
 
 def _svg_wrap(w: int, h: int, body: str, extra_style: str = "") -> str:
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+        f'width="{w}" height="{h}" viewBox="0 0 {w} {h}">\n'
         f"<style>{COMMON_ANIM_STYLE}{extra_style}</style>\n"
         f"{body}\n</svg>\n"
     )
@@ -185,19 +186,28 @@ def render_header(theme: Dict[str, Any]) -> str:
         f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="{theme["bg"]}" stroke="{theme["border"]}" stroke-width="2"/>'
     ]
 
-    # Left: Crisp rounded-square avatar embedded as base64 (GitHub Camo safe)
-    ox, oy, av_size = 34, 38, 284
+    # Left: Sharp embedded profile photo (no pixelation/blur) inside rounded square frame
+    ox, oy, aw = 34, 38, 284
     if AVATAR_PATH.exists():
-        b64 = base64.b64encode(AVATAR_PATH.read_bytes()).decode("ascii")
-        parts.extend([
-            "<defs>",
-            f'  <clipPath id="avatarClip"><rect x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" rx="16"/></clipPath>',
-            "</defs>",
-            f'<image href="data:image/png;base64,{b64}" x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" '
-            f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>',
-            f'<rect x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" rx="16" fill="none" '
-            f'stroke="{theme["accent"]}" stroke-opacity="0.55" stroke-width="2"/>',
-        ])
+        raw_bytes = AVATAR_PATH.read_bytes()
+        mime = "image/jpeg" if raw_bytes[:2] == b"\xff\xd8" else "image/png"
+        b64 = base64.b64encode(raw_bytes).decode("ascii")
+        data_uri = f"data:{mime};base64,{b64}"
+        parts.append(
+            f'<defs><clipPath id="avatarClip">'
+            f'<rect x="{ox}" y="{oy}" width="{aw}" height="{aw}" rx="16"/>'
+            f'</clipPath></defs>'
+        )
+        parts.append(f'<rect x="{ox}" y="{oy}" width="{aw}" height="{aw}" rx="16" fill="{theme["surface"]}"/>')
+        parts.append(
+            f'<image x="{ox}" y="{oy}" width="{aw}" height="{aw}" '
+            f'href="{data_uri}" xlink:href="{data_uri}" '
+            f'clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>'
+        )
+        parts.append(
+            f'<rect x="{ox}" y="{oy}" width="{aw}" height="{aw}" rx="16" '
+            f'fill="none" stroke="{theme["accent"]}" stroke-width="2" stroke-opacity="0.75"/>'
+        )
 
     # Right: 5x7 pixel font for HAYQAL inside a 39x9 decorative contribution backdrop
     word = "HAYQAL"
@@ -238,7 +248,7 @@ def render_header(theme: Dict[str, Any]) -> str:
     parts.append(
         f'<text class="reveal" x="378" y="294" font-family="{SANS_FAMILY}" font-size="22" font-weight="600" '
         f'fill="{theme["text"]}" style="animation-delay:0.8s">'
-        f'Computer Engineering @ FILKOM UB  •  AI Agents, DevOps &amp; Data Systems</text>'
+        f'Computer Engineering @ FILKOM UB  •  DevOps</text>'
     )
     parts.append(f'<circle class="reveal" cx="384" cy="324" r="5" fill="{theme["accent"]}" style="animation-delay:1.0s"/>')
     parts.append(
