@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import html
 import json
 import os
@@ -184,35 +185,19 @@ def render_header(theme: Dict[str, Any]) -> str:
         f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="{theme["bg"]}" stroke="{theme["border"]}" stroke-width="2"/>'
     ]
 
-    # Left: 34x34 pixel-square mosaic of avatar.png
-    grid_n = 34
-    cell = 8.4
-    gap = 1.4
-    step = cell
-    ox, oy = 34, 38
-
+    # Left: Crisp rounded-square avatar embedded as base64 (GitHub Camo safe)
+    ox, oy, av_size = 34, 38, 284
     if AVATAR_PATH.exists():
-        img = Image.open(AVATAR_PATH).convert("L").resize((grid_n, grid_n), Image.Resampling.BILINEAR)
-        pixels = img.load()
-        for r in range(grid_n):
-            for c in range(grid_n):
-                lum = pixels[c, r]
-                # High-contrast B&W manga: bright areas glow in dark mode or invert cleanly in light mode
-                norm = lum / 255.0
-                if theme["bg"].startswith("#0"):
-                    # Dark mode: bright ink -> brightest cyan, dark shadow -> empty/deep navy
-                    idx = min(5, int(norm * 5.99))
-                else:
-                    # Light mode: dark lines -> deepest cobalt, paper -> soft slate
-                    idx = min(5, int((1.0 - norm) * 5.99))
-                fill = theme["squares"][idx]
-                delay = round(((r + c) / (2 * grid_n)) * 1.4, 2)
-                x = ox + c * step
-                y = oy + r * step
-                parts.append(
-                    f'<rect class="sq" x="{x:.1f}" y="{y:.1f}" width="{cell - gap:.1f}" height="{cell - gap:.1f}" '
-                    f'rx="1.8" fill="{fill}" style="animation-delay:{delay}s"/>'
-                )
+        b64 = base64.b64encode(AVATAR_PATH.read_bytes()).decode("ascii")
+        parts.extend([
+            "<defs>",
+            f'  <clipPath id="avatarClip"><rect x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" rx="16"/></clipPath>',
+            "</defs>",
+            f'<image href="data:image/png;base64,{b64}" x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" '
+            f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>',
+            f'<rect x="{ox}" y="{oy}" width="{av_size}" height="{av_size}" rx="16" fill="none" '
+            f'stroke="{theme["accent"]}" stroke-opacity="0.55" stroke-width="2"/>',
+        ])
 
     # Right: 5x7 pixel font for HAYQAL inside a 39x9 decorative contribution backdrop
     word = "HAYQAL"
@@ -259,7 +244,7 @@ def render_header(theme: Dict[str, Any]) -> str:
     parts.append(
         f'<text class="reveal" x="398" y="330" font-family="{FONT_FAMILY}" font-size="16" '
         f'fill="{theme["muted"]}" style="animation-delay:1.0s">'
-        f'Malang, Indonesia  •  @KyuraNyx  •  KRTI 2026 National 2nd Place  •  GPA 3.79</text>'
+        f'Malang, Indonesia  •  @KyuraNyx</text>'
     )
 
     return _svg_wrap(w, h, "\n".join(parts))
