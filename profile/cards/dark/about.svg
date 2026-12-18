@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="304" viewBox="0 0 1280 304">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="304" viewBox="0 0 1280 304">
 <style>
   .reveal { opacity: 1; }
   .sq { animation: sqWave 7s ease-in-out infinite; }
